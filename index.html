@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIKE Gift Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="https://turquoise-reasonable-penguin-388.mypinata.cloud/ipfs/bafkreiconcyyp3447jlcrmsmil6w3punwvyvoxqkzqh76uq22u5ms34amq" alt="LIKE Logo" class="logo">
+        <h1>LIKE Gift Card Generator</h1>
+    </header>
+
+    <main>
+        <section class="card-form">
+            <h2>Create Your Gift Card</h2>
+            <form id="giftCardForm">
+                <label>Recipient Name:</label>
+                <input type="text" id="recipientName" placeholder="Enter recipient name" required>
+
+                <label>Gift Amount:</label>
+                <input type="number" id="amount" placeholder="Enter amount" required>
+
+                <label>Message:</label>
+                <textarea id="message" placeholder="Write a message"></textarea>
+
+                <button type="button" onclick="generateCard()">Generate Card</button>
+            </form>
+        </section>
+
+        <section class="card-preview" id="cardPreview">
+            <div class="gift-card">
+                <img src="https://turquoise-reasonable-penguin-388.mypinata.cloud/ipfs/bafkreiconcyyp3447jlcrmsmil6w3punwvyvoxqkzqh76uq22u5ms34amq" alt="LIKE Logo" class="card-logo">
+                <h3 id="previewName">Recipient Name</h3>
+                <p id="previewMessage">Your special message appears here!</p>
+                <h4 id="previewAmount">₹0</h4>
+                <p class="code" id="previewCode">LIKE-XXXX-XXXX-XXXX</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 LIKE Gift Cards. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
